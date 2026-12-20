@@ -7,33 +7,28 @@ td,th{border:1px solid #ddd;padding:8px;text-align:left;font-size:.95rem}th{back
 .k{color:#666;font-size:.9rem}</style></head><body>
 <h1>Faster Gizlilik Politikası — Geliştirici: ATK Apps</h1>
 <p class="k">Son güncelleme: 20.12.2026 · Geliştirici: ATK Apps · İletişim: <a href="mailto:atkapps.tr.en@gmail.com">atkapps.tr.en@gmail.com</a></p>
-<p>Faster kişisel bir oruç, adım ve beslenme takibi uygulamasıdır. <strong>Hesap açmanızı istemez, sizi tanımlamaz ve kayıtlarınızı geliştiriciye göndermez.</strong> Bütün kayıtlarınız yalnızca telefonunuzda durur.</p>
+<p>Faster kişisel bir oruç ve kilo takibi uygulamasıdır. <strong>Hesap açmanızı istemez, sizi tanımlamaz ve kayıtlarınızı geliştiriciye göndermez.</strong> Bütün kayıtlarınız yalnızca telefonunuzda durur.</p>
 
 <h2>Hangi veriler işleniyor?</h2>
 <table><tr><th>Veri</th><th>Nerede</th><th>Niçin</th></tr>
-<tr><td>Adım sayısı / hareket algılama</td><td>Yalnız telefonda</td><td>Günlük adım ve etkinlik takibi (telefonun adım sensörü)</td></tr>
-<tr><td>Oruç ve öğün kayıtları, kilo, profil bilgileri</td><td>Yalnız telefonda</td><td>Takip ve istatistik</td></tr>
-<tr><td>Barkod / ürün araması</td><td>Open Food Facts'e gönderilir</td><td>Besin değeri bilgisi (açık kaynak veritabanı, hesap gerektirmez)</td></tr>
-<tr><td>Öğün fotoğrafı (yalnız siz isterseniz)</td><td>Sizin seçtiğiniz yapay zekâ sağlayıcısına</td><td>Fotoğraftan kalori tahmini</td></tr>
+<tr><td>Profil bilgileri (yaş, boy, cinsiyet, hedef kilo, kalori tercihleri)</td><td>Yalnız telefonda</td><td>Bazal metabolizma ve plan hesabı</td></tr>
+<tr><td>Oruç kayıtları, kilo, vücut ölçüleri, egzersiz / yakılan kalori kayıtları, notlar</td><td>Yalnız telefonda</td><td>Takip, grafik ve istatistik</td></tr>
+<tr><td>Hatırlatıcı ayarları</td><td>Yalnız telefonda</td><td>Oruç ve öğün hatırlatma bildirimleri</td></tr>
 <tr><td>Hata raporu (uygulama çökerse; Profil sekmesinden kapatılabilir)</td><td>Geliştiricinin sunucusuna gönderilir</td><td>Hatayı bulup düzeltmek</td></tr>
 </table>
+<p>Uygulamadaki kaynak bağlantıları (sağlık makaleleri) yalnız siz dokunursanız telefonunuzun tarayıcısında açılır; uygulama bu sitelere veri göndermez.</p>
 
-<h2>Yapay zekâ özelliği (isteğe bağlı)</h2>
-<p>"Kendi yapay zekânı bağla" özelliğini kullanmak isterseniz <strong>kendi API anahtarınızı</strong> girersiniz
-(Anthropic Claude, OpenAI veya Google Gemini). Anahtar yalnız telefonunuzda saklanır; uygulamanın içine gömülü bir
-anahtar yoktur ve geliştirici bu kullanımdan ücret almaz. Bu özelliği açarsanız seçtiğiniz öğün fotoğrafı doğrudan o
-sağlayıcıya gider ve onun gizlilik politikasına tabi olur. Özelliği kullanmazsanız hiçbir fotoğraf hiçbir yere gitmez.</p>
+<h2>İzinler</h2>
+<p>Bildirim izni hatırlatıcılar için, telefon açılışında çalışma izni ise telefon yeniden başlatıldığında hatırlatıcıları yeniden kurmak için kullanılır. İnternet izni yalnız hata raporunu göndermek içindir.</p>
 
 <h2>Hata raporları ve iyileştirme verisi</h2>
-<p>Uygulama çöktüğünde ya da hata verdiğinde, hatayı düzeltebilmemiz için teknik bir rapor geliştiricinin sunucusuna gönderilir: uygulama ve Android sürümü, cihaz modeli, hata dökümü ve hangi ekranın açık olduğu. Raporda adınız, e-postanız ya da kişisel bilgileriniz bulunmaz; rapor sizi tanımlamayan rastgele bir kurulum numarasıyla gelir. Raporlar şifreli bağlantıyla gönderilir, yalnız hata düzeltmek için kullanılır ve üçüncü kişilerle paylaşılmaz. Profil → &quot;Hata Raporlarını Gönder&quot; anahtarından istediğiniz an kapatabilirsiniz.</p>
+<p>Uygulama çöktüğünde ya da hata verdiğinde, hatayı düzeltebilmemiz için teknik bir rapor geliştiricinin sunucusuna gönderilir: uygulama ve Android sürümü, cihaz modeli, hata dökümü ve hangi ekranın açık olduğu. Raporda adınız, e-postanız, sağlık kayıtlarınız ya da kişisel bilgileriniz bulunmaz; rapor sizi tanımlamayan rastgele bir kurulum numarasıyla gelir. Raporlar şifreli bağlantıyla gönderilir, yalnız hata düzeltmek için kullanılır, üçüncü kişilerle paylaşılmaz ve en geç 6 ay sonra silinir. Profil → &quot;Hata Raporlarını Gönder&quot; anahtarından istediğiniz an kapatabilirsiniz.</p>
 
 <h2>Paylaşım ve reklam</h2>
 <p>Veriler satılmaz, reklam ağlarıyla paylaşılmaz. Uygulamada reklam ve analiz/izleme aracı (SDK) yoktur.</p>
 
 <h2>Veri saklama ve silme</h2>
-<p>Uygulamanın oluşturduğu veriler telefonunuzda, uygulamanın özel klasöründe durur. Uygulamayı kaldırdığınızda
-bu veriler telefondan silinir. Dışa aktardığınız dosyalar (yedek, dışa aktarma) sizin seçtiğiniz klasörde kalır,
-onları siz silersiniz.</p>
+<p>Uygulamanın oluşturduğu veriler telefonunuzda, uygulamanın özel klasöründe durur. Uygulamayı kaldırdığınızda bu veriler telefondan silinir. Dışa aktardığınız yedek dosyaları (JSON / CSV) sizin seçtiğiniz klasörde kalır, onları siz silersiniz. Telefonunuzda Android'in kendi yedeklemesi açıksa uygulama verisi kendi Google hesabınızdaki yedeğe dahil edilebilir; bu yedeğe geliştirici erişemez.</p>
 
 <h2>Çocuklar</h2>
 <p>Uygulama çocuklara yönelik değildir ve çocuklardan bilerek veri toplamaz.</p>
